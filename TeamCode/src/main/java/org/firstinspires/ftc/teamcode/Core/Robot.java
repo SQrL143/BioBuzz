@@ -27,8 +27,8 @@ public class Robot {
     public DcMotorEx backLeftDrive;
     public DcMotorEx backRightDrive;
 
-    public DcMotorEx launchLeft;
-    public DcMotorEx launchRight;
+    public DcMotorEx launchGateMotor;
+    public DcMotorEx launchMotor;
     public DcMotorEx intakeMotor;
 
     public DcMotorEx intakeMotorLeft;
@@ -93,8 +93,8 @@ public class Robot {
 
         intakeMotor = hardwareMap.get(DcMotorEx.class, "intakeMotor");
 
-        launchLeft = hardwareMap.get(DcMotorEx.class, "launchLeft");
-        launchRight = hardwareMap.get(DcMotorEx.class, "launchRight");
+        launchGateMotor = hardwareMap.get(DcMotorEx.class, "launchGateMotor");
+        launchMotor = hardwareMap.get(DcMotorEx.class, "launchMotor");
 
 
         voltageSensor = hardwareMap.get(VoltageSensor.class, "Control Hub");
